@@ -266,5 +266,5 @@ certification:
 
 ## About Me
 
-I am currently conducting research on machine-learning applications to drug discovery at the [Computational Life Science Laboratory](https://ycu-iil.github.io/cls-lab.jp.github.io/), Graduate School of Medical Life Science, Yokohama City University, and the [Laboratory for Structure-Based Molecular Design](https://www.bdr.riken.jp/en/research/labs/honma-t/index.html), RIKEN Center for Integrated Medical Sciences.
+I am currently conducting research on machine-learning applications to drug discovery at the [Computational Life Science Laboratory](https://ycu-iil.github.io/cls-lab.jp.github.io/), Graduate School of Medical Life Science, Yokohama City University, and the [Laboratory for Structure-Based Molecular Design](https://www.riken.jp/research/labs/ims/struct_mol_des/index.html), RIKEN Center for Integrated Medical Sciences.
 <!-- Chien Shiung Wu is a professor of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks. -->
