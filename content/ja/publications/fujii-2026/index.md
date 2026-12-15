@@ -16,6 +16,8 @@ date: '2026-08-21'
 publishDate: '2026-08-21T00:00:00Z'
 publication_types:
 - article-journal
+tags:
+- peer-reviewed
 publication: '*Communications Chemistry*'
 links:
 - name: DOI

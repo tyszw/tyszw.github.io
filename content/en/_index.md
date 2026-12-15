@@ -53,15 +53,20 @@ sections:
   #     view: article-grid
   #     columns: 2
 
-  - block: collection
+  - block: grouped-collection
     id: publications
     content:
       title: Publications
-      text: ""
+      count: 5
       filters:
         folders:
           - publications
-        exclude_featured: false
+      groups:
+        - title: Peer-reviewed Publications
+          tag: peer-reviewed
+        - title: Other Publications
+          tag: other-publications
+          empty_text: No publications listed yet.
     design:
       view: citation
 

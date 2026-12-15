@@ -13,6 +13,8 @@ date: '2023-07-01'
 publishDate: '2025-02-01T05:35:48.347815Z'
 publication_types:
 - article-journal
+tags:
+- peer-reviewed
 publication: '*WIREs Computational Molecular Science*, 13, e1680'
 # doi: 10.1002/wcms.1680
 links:
